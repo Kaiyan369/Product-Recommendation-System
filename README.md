@@ -1,2 +1,2 @@
 # Product-Recommendation-System
-# MIT program assignment
+MIT program assignment
